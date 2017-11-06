@@ -24,6 +24,3 @@ Call device.Connect() to connect to the MTP device.
     }  
 
 See the MediaDevices.chm for more information. 
-
-Feel free to contact me if you need additional features or find bugs with your devices. 
-
