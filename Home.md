@@ -11,19 +11,17 @@ Call device.Connect() to connect to the MTP device.
 
 ## Example: 
 
-> var devices = MediaDevice.GetDevices();
->
-> using (var device = devices.First(d => d.FriendlyName == "My Cell Phone"))
-> {
->
->   device.Connect();
->   device.CreateDirectory(@"\Phone\Documents\Temp");
->   using(FileStream stream = File.OpenRead(@"C:/Temp/Test.txt"))
->   {
->     device.UploadFile(stream, @"\Phone\Documents\Temp\Test.txt");
->   }
->   device.Disconnect();
-> }
+    var devices = MediaDevice.GetDevices();
+    using (var device = devices.First(d => d.FriendlyName == "My Cell Phone"))  
+    {  
+        device.Connect();  
+        device.CreateDirectory(@"\Phone\Documents\Temp");   
+        using(FileStream stream = File.OpenRead(@"C:/Temp/Test.txt"))   
+        {   
+            device.UploadFile(stream, @"\Phone\Documents\Temp\Test.txt");   
+        }   
+        device.Disconnect();   
+     }  
 
 See the MediaDevices.chm for more information. 
 
