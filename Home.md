@@ -21,7 +21,7 @@ Call device.Connect() to connect to the MTP device.
             device.UploadFile(stream, @"\Phone\Documents\Temp\Test.txt");   
         }   
         device.Disconnect();   
-     }  
+    }  
 
 See the MediaDevices.chm for more information. 
 
