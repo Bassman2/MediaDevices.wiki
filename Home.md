@@ -2,6 +2,10 @@
 
 Media Devices is a API to interact with MTP (Media Transfer Protocol) devices like cell phones, tablets and cameras.
 
+## Download
+
+[NuGet Package](https://www.nuget.org/packages/MediaDevices/)
+
 ## Getting Started
 To get started, add the MediaDevices package to your project.
 
